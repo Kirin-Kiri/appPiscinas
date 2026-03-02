@@ -1,0 +1,6 @@
+El scope de la aplicación ¿qué abarca exactamente, en la base de datos que se quiere almacenar?
+Solo mediciones o todos los datos que pide SILOÉ? ej: clase vaso, tipo vaso, volumen agua, profundidad. 
+Qué debe hacer exactamente la aplicación:
+* automatizar inserciones de mediciones mediante IoT sensor -> cloud
+* proporcionar una interfaz de usuario para realizar informe diario y anual de las piscinas
+* 
